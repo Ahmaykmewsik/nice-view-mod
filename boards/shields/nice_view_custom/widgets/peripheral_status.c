@@ -137,7 +137,7 @@ int zmk_widget_status_init(struct zmk_widget_status *widget, lv_obj_t *parent) {
 		int r = sys_random32_get();
 		if ((r & (1 << 0)) && (r & (1 << 1)))
 		{
-			image = &flowey_toungue;
+			image = &floweytounge;
 		}
 	}	
     lv_img_set_src(art, image);

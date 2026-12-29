@@ -132,7 +132,7 @@ int zmk_widget_status_init(struct zmk_widget_status *widget, lv_obj_t *parent) {
 	
 	int index = sys_random32_get() % ARRAY_COUNT(images);
 	lv_img_dsc_t *image = images[index];
-	if (image == &flowery)
+	if (image == &flowey)
 	{
 		int r = sys_random32_get();
 		if ((r & (1 << 0)) && (r & (1 << 1)))

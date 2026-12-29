@@ -27,7 +27,7 @@ LV_IMG_DECLARE(bb);
 LV_IMG_DECLARE(beatrice);
 LV_IMG_DECLARE(birdbrain);
 LV_IMG_DECLARE(flowery);
-LV_IMG_DECLARE(flowerytounge);
+LV_IMG_DECLARE(flowerytoungue);
 LV_IMG_DECLARE(giselle);
 LV_IMG_DECLARE(granddad);
 LV_IMG_DECLARE(hertzfeldt);
@@ -137,7 +137,7 @@ int zmk_widget_status_init(struct zmk_widget_status *widget, lv_obj_t *parent) {
 		int r = sys_random32_get();
 		if ((r & (1 << 0)) && (r & (1 << 1)))
 		{
-			image = &floweytounge;
+			image = &floweytoungue;
 		}
 	}	
     lv_img_set_src(art, image);

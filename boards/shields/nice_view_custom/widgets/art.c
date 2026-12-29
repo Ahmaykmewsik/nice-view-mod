@@ -567,11 +567,11 @@ const lv_img_dsc_t birdbrain = {
   .data = birdbrain_map,
 };
 
-#ifndef LV_ATTRIBUTE_IMG_FLOWEYTOUNGE
-#define LV_ATTRIBUTE_IMG_FLOWEYTOUNGE
+#ifndef LV_ATTRIBUTE_IMG_FLOWEYTOUNGUE
+#define LV_ATTRIBUTE_IMG_FLOWEYTOUNGUE
 #endif
 
-const LV_ATTRIBUTE_MEM_ALIGN LV_ATTRIBUTE_LARGE_CONST LV_ATTRIBUTE_IMG_FLOWEYTOUNGE uint8_t floweytounge_map[] = {
+const LV_ATTRIBUTE_MEM_ALIGN LV_ATTRIBUTE_LARGE_CONST LV_ATTRIBUTE_IMG_FLOWEYTOUNGE uint8_t floweytoungue_map[] = {
   COLOR_INDEXES,
   0xff, 0xff, 0xff, 0xff, 0xff, 0xff, 0xff, 0xff, 0xff, 0xff, 0xff, 0xff, 0xff, 0xff, 0xff, 0xff, 0xff, 0xf0, 
   0xff, 0xff, 0xff, 0xff, 0xff, 0xff, 0xff, 0xff, 0xff, 0xff, 0xff, 0xff, 0xff, 0xff, 0xff, 0xff, 0xff, 0xf0, 
@@ -643,14 +643,14 @@ const LV_ATTRIBUTE_MEM_ALIGN LV_ATTRIBUTE_LARGE_CONST LV_ATTRIBUTE_IMG_FLOWEYTOU
   0xff, 0xff, 0xff, 0xff, 0xff, 0xff, 0xff, 0xff, 0xff, 0xff, 0xff, 0xff, 0xff, 0xff, 0xff, 0xff, 0xff, 0xf0, 
 };
 
-const lv_img_dsc_t floweytounge = {
+const lv_img_dsc_t floweytoungue = {
   .header.cf = LV_IMG_CF_INDEXED_1BIT,
   .header.always_zero = 0,
   .header.reserved = 0,
   .header.w = 140,
   .header.h = 68,
   .data_size = 1232,
-  .data = floweytounge_map,
+  .data = floweytoungue_map,
 };
 
 #ifndef LV_ATTRIBUTE_IMG_FLOWEY

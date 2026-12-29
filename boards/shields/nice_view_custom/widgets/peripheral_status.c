@@ -23,6 +23,19 @@ LOG_MODULE_DECLARE(zmk, CONFIG_ZMK_LOG_LEVEL);
 
 #include "peripheral_status.h"
 
+LV_IMG_DECLARE(bb);
+LV_IMG_DECLARE(beatrice);
+LV_IMG_DECLARE(birdbrain);
+LV_IMG_DECLARE(flowery);
+LV_IMG_DECLARE(flowerytounge);
+LV_IMG_DECLARE(giselle);
+LV_IMG_DECLARE(granddad);
+LV_IMG_DECLARE(hertzfeldt);
+LV_IMG_DECLARE(monmokuma);
+LV_IMG_DECLARE(ranma);
+LV_IMG_DECLARE(utena);
+LV_IMG_DECLARE(yumenikki);
+
 static sys_slist_t widgets = SYS_SLIST_STATIC_INIT(&widgets);
 
 struct peripheral_status_state {

@@ -1254,5 +1254,5 @@ const lv_img_dsc_t yumenikki = {
   .header.w = 140,
   .header.h = 68,
   .data_size = 1232,
-  .data = yumeniki_map,
+  .data = yumenikki_map,
 };

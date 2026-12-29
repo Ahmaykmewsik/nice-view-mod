@@ -31,7 +31,7 @@ LV_IMG_DECLARE(flowerytounge);
 LV_IMG_DECLARE(giselle);
 LV_IMG_DECLARE(granddad);
 LV_IMG_DECLARE(hertzfeldt);
-LV_IMG_DECLARE(monmokuma);
+LV_IMG_DECLARE(monnokuma);
 LV_IMG_DECLARE(ranma);
 LV_IMG_DECLARE(utena);
 LV_IMG_DECLARE(yumenikki);

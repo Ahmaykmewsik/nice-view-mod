@@ -130,11 +130,11 @@ int zmk_widget_status_init(struct zmk_widget_status *widget, lv_obj_t *parent) {
 	lv_img_dsc_t *images[] = {&bb, &beatrice, &birdbrain, &flowey, &giselle, &granddad, &hertzfeldt, 
 		&monokuma, &ranma, &utena, &yumenikki};
 	
-	int index = sys_random32_get() % ARRAY_COUNT(images);
+	int index = sys_rand32_get() % ARRAY_COUNT(images);
 	lv_img_dsc_t *image = images[index];
 	if (image == &flowey)
 	{
-		int r = sys_random32_get();
+		int r = sys_rand32_get();
 		if ((r & (1 << 0)) && (r & (1 << 1)))
 		{
 			image = &floweytoungue;

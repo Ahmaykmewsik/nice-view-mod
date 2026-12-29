@@ -26,8 +26,8 @@ LOG_MODULE_DECLARE(zmk, CONFIG_ZMK_LOG_LEVEL);
 LV_IMG_DECLARE(bb);
 LV_IMG_DECLARE(beatrice);
 LV_IMG_DECLARE(birdbrain);
-LV_IMG_DECLARE(flowery);
-LV_IMG_DECLARE(flowerytoungue);
+LV_IMG_DECLARE(flowey);
+LV_IMG_DECLARE(floweytoungue);
 LV_IMG_DECLARE(giselle);
 LV_IMG_DECLARE(granddad);
 LV_IMG_DECLARE(hertzfeldt);
@@ -127,7 +127,7 @@ int zmk_widget_status_init(struct zmk_widget_status *widget, lv_obj_t *parent) {
     lv_canvas_set_buffer(top, widget->cbuf, CANVAS_SIZE, CANVAS_SIZE, LV_IMG_CF_TRUE_COLOR);
     lv_obj_t *art = lv_img_create(widget->obj);
 
-	lv_img_dsc_t *images[] = {&bb, &beatrice, &birdbrain, &flowery, &giselle, &granddad, &hertzfeldt, 
+	lv_img_dsc_t *images[] = {&bb, &beatrice, &birdbrain, &flowey, &giselle, &granddad, &hertzfeldt, 
 		&monokuma, &ranma, &utena, &yumenikki};
 	
 	int index = sys_random32_get() % ARRAY_COUNT(images);
